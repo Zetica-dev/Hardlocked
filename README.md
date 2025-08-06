@@ -1,0 +1,2 @@
+# Hardlocked
+server minecraft
